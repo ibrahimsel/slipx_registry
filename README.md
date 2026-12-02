@@ -42,7 +42,7 @@ Contribution is a by-product of fitting, not a separate act:
    slipx-id session.yaml
    ```
 
-   `slipx-id` ships with SlipX 0.4.0. Until that release is on PyPI,
+   `slipx-id` ships with SlipX 0.3.0. Until that release is on PyPI,
    install from source instead:
 
    ```

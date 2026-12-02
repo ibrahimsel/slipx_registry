@@ -18,7 +18,7 @@ jobs:
           python-version: "3.12"
       # The bar is code inside the SlipX distribution
       # (slipx_schema.rules.check_registry_submission, schema 0.4.0).
-      # The published 0.2.0 predates it, so until the 0.4.0 release is on
+      # The published 0.2.0 predates it, so until the 0.3.0 release is on
       # PyPI this installs from source; switch to `pip install slipx
       # pyyaml` at that release, and pin only if a check change ever needs
       # staging.
