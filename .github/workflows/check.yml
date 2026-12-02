@@ -17,10 +17,8 @@ jobs:
         with:
           python-version: "3.12"
       # The bar is code inside the SlipX distribution
-      # (slipx_schema.rules.check_registry_submission, schema 0.4.0).
-      # The published 0.2.0 predates it, so until the 0.3.0 release is on
-      # PyPI this installs from source; switch to `pip install slipx
-      # pyyaml` at that release, and pin only if a check change ever needs
+      # (slipx_schema.rules.check_registry_submission, schema 0.4.0),
+      # first released in 0.3.0. Pin only if a check change ever needs
       # staging.
-      - run: pip install "slipx @ git+https://github.com/ibrahimsel/slipx" pyyaml
+      - run: pip install "slipx>=0.3.0" pyyaml
       - run: python tools/check_submission.py
